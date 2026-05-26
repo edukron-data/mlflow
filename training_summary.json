@@ -1,0 +1,63 @@
+{
+  "experiment": "iris-multi-version-demo",
+  "registered_model": "IrisClassifier",
+  "tracking_uri": "file:///C:/Users/Admin/mlflow/mlruns",
+  "production_version": "5",
+  "runs": [
+    {
+      "run_id": "f7e31fe5f82540e8b1379cd01145f937",
+      "version_label": "v1-logistic-baseline",
+      "model_version": 1,
+      "metrics": {
+        "accuracy": 0.9210526315789473,
+        "precision_macro": 0.9246031746031745,
+        "recall_macro": 0.923076923076923,
+        "f1_macro": 0.9229629629629629
+      }
+    },
+    {
+      "run_id": "5610c3c4b1524bff8c84766c003614c6",
+      "version_label": "v2-rf-small",
+      "model_version": 2,
+      "metrics": {
+        "accuracy": 0.9473684210526315,
+        "precision_macro": 0.9487179487179488,
+        "recall_macro": 0.9487179487179488,
+        "f1_macro": 0.9487179487179488
+      }
+    },
+    {
+      "run_id": "79333b2ae7c44db2be0dc558007be90b",
+      "version_label": "v3-rf-large",
+      "model_version": 3,
+      "metrics": {
+        "accuracy": 0.8947368421052632,
+        "precision_macro": 0.903030303030303,
+        "recall_macro": 0.8974358974358975,
+        "f1_macro": 0.8968253968253969
+      }
+    },
+    {
+      "run_id": "ba105657b1a34ffb8d0d75f587e6f1ae",
+      "version_label": "v4-svm-rbf",
+      "model_version": 4,
+      "metrics": {
+        "accuracy": 0.9473684210526315,
+        "precision_macro": 0.9487179487179488,
+        "recall_macro": 0.9487179487179488,
+        "f1_macro": 0.9487179487179488
+      }
+    },
+    {
+      "run_id": "77398d5ae3804231b49a377c0ab04a55",
+      "version_label": "v5-gbm-tuned",
+      "model_version": 5,
+      "metrics": {
+        "accuracy": 0.9736842105263158,
+        "precision_macro": 0.9761904761904763,
+        "recall_macro": 0.9743589743589745,
+        "f1_macro": 0.974320987654321
+      }
+    }
+  ]
+}
